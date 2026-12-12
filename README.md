@@ -53,4 +53,4 @@ Open the local URL printed by Streamlit, upload `Home_Credit_Default_Risk_Projec
 
 ## Expected generated outputs
 
-After a successful full notebook run, `reports/` will contain the model leaderboard, logistic odds ratios, missingness audit and serialized fitted models. The notebook's CV/model cells are computationally intensive on a CPU; use the required full dataset for the final submission and viva.
+After a successful full notebook run, `reports/` will contain the model leaderboard, logistic odds ratios, missingness audit and serialized fitted models. The notebook's CV/model cells are computationally intensive on a CPU
