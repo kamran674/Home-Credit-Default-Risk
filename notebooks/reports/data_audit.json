@@ -1,0 +1,53 @@
+{
+  "train_shape": [
+    307511,
+    122
+  ],
+  "test_shape": [
+    48744,
+    121
+  ],
+  "dictionary_shape": [
+    219,
+    5
+  ],
+  "target_counts": {
+    "0": 282686,
+    "1": 24825
+  },
+  "target_rate": 0.08072881945686496,
+  "missing_top": {
+    "COMMONAREA_AVG": 69.87229725115525,
+    "COMMONAREA_MODE": 69.87229725115525,
+    "COMMONAREA_MEDI": 69.87229725115525,
+    "NONLIVINGAPARTMENTS_MEDI": 69.43296337366793,
+    "NONLIVINGAPARTMENTS_MODE": 69.43296337366793,
+    "NONLIVINGAPARTMENTS_AVG": 69.43296337366793,
+    "FONDKAPREMONT_MODE": 68.38617155158677,
+    "LIVINGAPARTMENTS_AVG": 68.35495315614726,
+    "LIVINGAPARTMENTS_MEDI": 68.35495315614726,
+    "LIVINGAPARTMENTS_MODE": 68.35495315614726,
+    "FLOORSMIN_MODE": 67.84862980511267,
+    "FLOORSMIN_AVG": 67.84862980511267,
+    "FLOORSMIN_MEDI": 67.84862980511267,
+    "YEARS_BUILD_AVG": 66.49778381911543,
+    "YEARS_BUILD_MODE": 66.49778381911543
+  },
+  "split_sizes": {
+    "train": 215257,
+    "validation": 46127,
+    "test": 46127
+  },
+  "missing_numeric_flags": 71,
+  "categorical_columns": 16,
+  "winsor_caps": {
+    "AMT_INCOME_TOTAL": [
+      45000.0,
+      472500.0
+    ],
+    "AMT_CREDIT": [
+      76410.0,
+      1853332.2000000027
+    ]
+  }
+}
